@@ -5,7 +5,7 @@
     "prettier": "prettier src --check"
   },
   "devDependencies": {
-    "eslint": "^8.57.1",
+    "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
     "prettier": "^3.10.1"
   }
